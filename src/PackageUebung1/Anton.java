@@ -1,0 +1,10 @@
+package PackageUebung1;
+
+public class Anton {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
